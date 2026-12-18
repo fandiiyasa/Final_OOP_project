@@ -1,0 +1,102 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="960" viewBox="0 0 1920 960">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L9,3 L0,6 z" fill="#000000"/>
+    </marker>
+    <marker id="hollowTriangle" markerWidth="16" markerHeight="16" refX="1" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,1 L15,8 L0,15 z" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+    </marker>
+  </defs>
+  <title>Class Diagram RentGear</title>
+<text x="20" y="38" font-family="Helvetica, Arial, sans-serif" font-size="22" font-weight="bold" text-anchor="start" fill="#000">Class Diagram - RentGear: Sistem Penyewaan Alat Studio</text>
+<rect x="300" y="70" width="470" height="331" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<line x1="300" y1="112" x2="770" y2="112" stroke="#000000" stroke-width="1.4"/>
+<line x1="300" y1="222" x2="770" y2="222" stroke="#000000" stroke-width="1.4"/>
+<text x="535.0" y="97" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#000">Alat (Superclass)</text>
+<text x="312" y="134" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ kode : str</text>
+<text x="312" y="157" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ nama : str</text>
+<text x="312" y="180" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000"># _kondisi : str</text>
+<text x="312" y="203" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">- __tarif_per_hari : float</text>
+<text x="312" y="244" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ __init__(kode, nama, tarif, kondisi)</text>
+<text x="312" y="267" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ get_tarif() : float</text>
+<text x="312" y="290" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ set_tarif(tarif) : void</text>
+<text x="312" y="313" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ hitung_sewa(hari, diskon=0) : float</text>
+<text x="312" y="336" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ get_kondisi() : str</text>
+<text x="312" y="359" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ set_kondisi(kondisi) : void</text>
+<text x="312" y="382" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ info() : str</text>
+<rect x="900" y="70" width="470" height="331" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<line x1="900" y1="112" x2="1370" y2="112" stroke="#000000" stroke-width="1.4"/>
+<line x1="900" y1="245" x2="1370" y2="245" stroke="#000000" stroke-width="1.4"/>
+<text x="1135.0" y="97" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#000">Penyewaan</text>
+<text x="912" y="134" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ penyewa : Penyewa</text>
+<text x="912" y="157" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ jaminan : Jaminan</text>
+<text x="912" y="180" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ daftar_alat : list[Alat]</text>
+<text x="912" y="203" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ lama_sewa : int</text>
+<text x="912" y="226" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">- __total_biaya : float</text>
+<text x="912" y="267" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ __init__(penyewa, lama_sewa, jaminan)</text>
+<text x="912" y="290" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ tambah_alat(*alat) : void</text>
+<text x="912" y="313" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ hitung_total(diskon=0) : float</text>
+<text x="912" y="336" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ hitung_denda(hari_telat) : float</text>
+<text x="912" y="359" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ get_total_biaya() : float</text>
+<text x="912" y="382" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ cetak_struk(diskon=0, hari_telat=0) : str</text>
+<rect x="1500" y="70" width="360" height="239" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<line x1="1500" y1="112" x2="1860" y2="112" stroke="#000000" stroke-width="1.4"/>
+<line x1="1500" y1="199" x2="1860" y2="199" stroke="#000000" stroke-width="1.4"/>
+<text x="1680.0" y="97" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#000">Penyewa</text>
+<text x="1512" y="134" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ nama : str</text>
+<text x="1512" y="157" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ no_hp : str</text>
+<text x="1512" y="180" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">- __no_identitas : str</text>
+<text x="1512" y="221" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ __init__(nama, no_hp, no_identitas)</text>
+<text x="1512" y="244" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ get_no_identitas() : str</text>
+<text x="1512" y="267" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ get_no_identitas_tersamar() : str</text>
+<text x="1512" y="290" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ validasi_no_hp(no) : bool</text>
+<rect x="60" y="580" width="450" height="193" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<line x1="60" y1="622" x2="510" y2="622" stroke="#000000" stroke-width="1.4"/>
+<line x1="60" y1="686" x2="510" y2="686" stroke="#000000" stroke-width="1.4"/>
+<text x="285.0" y="607" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#000">Kamera</text>
+<text x="72" y="644" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ resolusi : int</text>
+<text x="72" y="667" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ biaya_lensa : float</text>
+<text x="72" y="708" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ __init__(kode, nama, tarif, resolusi, ...)</text>
+<text x="72" y="731" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ hitung_sewa(hari, diskon=0) : float «override»</text>
+<text x="72" y="754" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ info() : str «override»</text>
+<rect x="570" y="580" width="460" height="193" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<line x1="570" y1="622" x2="1030" y2="622" stroke="#000000" stroke-width="1.4"/>
+<line x1="570" y1="686" x2="1030" y2="686" stroke="#000000" stroke-width="1.4"/>
+<text x="800.0" y="607" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#000">AlatMusik</text>
+<text x="582" y="644" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ jenis : str</text>
+<text x="582" y="667" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000"># _biaya_perawatan : float</text>
+<text x="582" y="708" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ __init__(kode, nama, tarif, jenis, ...)</text>
+<text x="582" y="731" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ hitung_sewa(hari, diskon=0) : float «override»</text>
+<text x="582" y="754" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ info() : str «override»</text>
+<rect x="1450" y="580" width="420" height="331" fill="#ffffff" stroke="#000000" stroke-width="1.6"/>
+<line x1="1450" y1="622" x2="1870" y2="622" stroke="#000000" stroke-width="1.4"/>
+<line x1="1450" y1="732" x2="1870" y2="732" stroke="#000000" stroke-width="1.4"/>
+<text x="1660.0" y="607" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="bold" text-anchor="middle" fill="#000">Jaminan</text>
+<text x="1462" y="644" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ jenis : str</text>
+<text x="1462" y="667" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ JENIS_VALID : dict</text>
+<text x="1462" y="690" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">- __nomor : str</text>
+<text x="1462" y="713" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">- __status : str</text>
+<text x="1462" y="754" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ __init__(jenis, nomor)</text>
+<text x="1462" y="777" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ get_nomor() : str</text>
+<text x="1462" y="800" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ get_nomor_tersamar() : str</text>
+<text x="1462" y="823" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ get_status() : str</text>
+<text x="1462" y="846" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ kembalikan() : void</text>
+<text x="1462" y="869" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ is_ditahan() : bool</text>
+<text x="1462" y="892" font-family="Helvetica, Arial, sans-serif" font-size="13.5" font-weight="normal" text-anchor="start" fill="#000">+ info() : str</text>
+<line x1="285.0" y1="550" x2="285.0" y2="580" stroke="#000" stroke-width="1.6"/>
+<line x1="800.0" y1="550" x2="800.0" y2="580" stroke="#000" stroke-width="1.6"/>
+<line x1="285.0" y1="550" x2="800.0" y2="550" stroke="#000" stroke-width="1.6"/>
+<line x1="535.0" y1="431" x2="535.0" y2="550" stroke="#000" stroke-width="1.6"/>
+<polygon points="535.0,401 520.0,431 550.0,431" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+<line x1="868" y1="240" x2="782" y2="240" stroke="#000" stroke-width="1.6"/>
+<polygon points="900,240 884,232 868,240 884,248" fill="#ffffff" stroke="#000" stroke-width="1.6"/>
+<polygon points="770,240 782,233 782,247" fill="#000"/>
+<text x="825" y="228" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#000">mencakup 1..*</text>
+<line x1="1370" y1="170" x2="1500" y2="170" stroke="#000" stroke-width="1.6"/>
+<text x="1435" y="160" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="middle" fill="#000">melakukan 1 : 0..*</text>
+<polyline points="1370,330 1410,330 1410,535 1660.0,535 1660.0,580" fill="none" stroke="#000" stroke-width="1.6"/>
+<text x="1420" y="470" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#000">menahan 1</text>
+<text x="1638" y="568" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="end" fill="#000">1</text>
+</svg>

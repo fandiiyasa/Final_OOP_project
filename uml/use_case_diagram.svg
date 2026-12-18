@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="1060" viewBox="0 0 1540 1060">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L9,3 L0,6 z" fill="#000000"/>
+    </marker>
+    <marker id="hollowTriangle" markerWidth="16" markerHeight="16" refX="1" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,1 L15,8 L0,15 z" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+    </marker>
+  </defs>
+  <title>Use Case Diagram RentGear</title>
+<text x="20" y="38" font-family="Helvetica, Arial, sans-serif" font-size="24" font-weight="bold" text-anchor="start" fill="#000">Use Case Diagram - RentGear</text>
+<rect x="280" y="70" width="1070" height="940" fill="none" stroke="#000" stroke-width="1.8"/>
+<text x="815" y="100" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="bold" text-anchor="middle" fill="#000">Sistem RentGear</text>
+<circle cx="140" cy="594" r="14" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<line x1="140" y1="608" x2="140" y2="654" stroke="#000" stroke-width="1.8"/>
+<line x1="112" y1="626" x2="168" y2="626" stroke="#000" stroke-width="1.8"/>
+<line x1="140" y1="654" x2="118" y2="692" stroke="#000" stroke-width="1.8"/>
+<line x1="140" y1="654" x2="162" y2="692" stroke="#000" stroke-width="1.8"/>
+<text x="140" y="722" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="middle" fill="#000">Petugas</text>
+<circle cx="1455" cy="124" r="14" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<line x1="1455" y1="138" x2="1455" y2="184" stroke="#000" stroke-width="1.8"/>
+<line x1="1427" y1="156" x2="1483" y2="156" stroke="#000" stroke-width="1.8"/>
+<line x1="1455" y1="184" x2="1433" y2="222" stroke="#000" stroke-width="1.8"/>
+<line x1="1455" y1="184" x2="1477" y2="222" stroke="#000" stroke-width="1.8"/>
+<text x="1455" y="252" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="normal" text-anchor="middle" fill="#000">Penyewa</text>
+<ellipse cx="650" cy="150" rx="185" ry="40" fill="#ffffff" stroke="#000000" stroke-width="1.7"/>
+<text x="650" y="155.25" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">Input Data Penyewa</text>
+<ellipse cx="650" cy="258" rx="185" ry="40" fill="#ffffff" stroke="#000000" stroke-width="1.7"/>
+<text x="650" y="263.25" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">Pilih Alat Sewa</text>
+<ellipse cx="650" cy="366" rx="185" ry="40" fill="#ffffff" stroke="#000000" stroke-width="1.7"/>
+<text x="650" y="371.25" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">Tentukan Lama Sewa &amp; Opsi Tambahan</text>
+<ellipse cx="650" cy="474" rx="185" ry="40" fill="#ffffff" stroke="#000000" stroke-width="1.7"/>
+<text x="650" y="479.25" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">Input Jaminan Kartu Identitas</text>
+<ellipse cx="650" cy="594" rx="185" ry="40" fill="#ffffff" stroke="#000000" stroke-width="1.7"/>
+<text x="650" y="599.25" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">Hitung Biaya Sewa</text>
+<ellipse cx="650" cy="706" rx="185" ry="40" fill="#ffffff" stroke="#000000" stroke-width="1.7"/>
+<text x="650" y="711.25" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">Lihat &amp; Cetak Struk</text>
+<ellipse cx="650" cy="818" rx="185" ry="40" fill="#ffffff" stroke="#000000" stroke-width="1.7"/>
+<text x="650" y="823.25" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">Hitung Denda Keterlambatan</text>
+<ellipse cx="650" cy="930" rx="185" ry="40" fill="#ffffff" stroke="#000000" stroke-width="1.7"/>
+<text x="650" y="935.25" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">Reset Form</text>
+<ellipse cx="1130" cy="290" rx="140" ry="42" fill="#ffffff" stroke="#000000" stroke-width="1.7"/>
+<text x="1130" y="295.25" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">Validasi Input</text>
+<line x1="176" y1="640" x2="465" y2="150" stroke="#000" stroke-width="1.5"/>
+<line x1="176" y1="640" x2="465" y2="258" stroke="#000" stroke-width="1.5"/>
+<line x1="176" y1="640" x2="465" y2="366" stroke="#000" stroke-width="1.5"/>
+<line x1="176" y1="640" x2="465" y2="474" stroke="#000" stroke-width="1.5"/>
+<line x1="176" y1="640" x2="465" y2="594" stroke="#000" stroke-width="1.5"/>
+<line x1="176" y1="640" x2="465" y2="706" stroke="#000" stroke-width="1.5"/>
+<line x1="176" y1="640" x2="465" y2="818" stroke="#000" stroke-width="1.5"/>
+<line x1="176" y1="640" x2="465" y2="930" stroke="#000" stroke-width="1.5"/>
+<line x1="835" y1="150" x2="1458" y2="150" stroke="#000" stroke-width="1.5"/>
+<line x1="835" y1="150" x2="1010" y2="266" stroke="#000" stroke-width="1.5" stroke-dasharray="7,6" marker-end="url(#arrow)"/>
+<text x="930" y="185" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#000">«include»</text>
+<line x1="835" y1="366" x2="1000" y2="312" stroke="#000" stroke-width="1.5" stroke-dasharray="7,6" marker-end="url(#arrow)"/>
+<text x="920" y="378" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#000">«include»</text>
+<line x1="835" y1="474" x2="992" y2="330" stroke="#000" stroke-width="1.5" stroke-dasharray="7,6" marker-end="url(#arrow)"/>
+<text x="910" y="430" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#000">«include»</text>
+<polyline points="835,818 1245,818 1245,594 838,594" fill="none" stroke="#000" stroke-width="1.5" stroke-dasharray="7,6" marker-end="url(#arrow)"/>
+<text x="1258" y="710" font-family="Helvetica, Arial, sans-serif" font-size="13" font-weight="normal" text-anchor="start" fill="#000">«extend»</text>
+</svg>

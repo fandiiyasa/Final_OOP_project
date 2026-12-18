@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1540" height="1530" viewBox="0 0 1540 1530">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <defs>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="9" refY="3" orient="auto" markerUnits="strokeWidth">
+      <path d="M0,0 L9,3 L0,6 z" fill="#000000"/>
+    </marker>
+    <marker id="hollowTriangle" markerWidth="16" markerHeight="16" refX="1" refY="8" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0,1 L15,8 L0,15 z" fill="#ffffff" stroke="#000000" stroke-width="1.5"/>
+    </marker>
+  </defs>
+  <title>Activity Diagram RentGear</title>
+<text x="20" y="45" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="bold" text-anchor="start" fill="#000">Activity Diagram - Proses Penyewaan Alat</text>
+<circle cx="700" cy="70" r="16" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<line x1="700" y1="86" x2="700" y2="112" stroke="#000" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="485.0" y="113.0" width="430" height="84" rx="30" ry="30" fill="#ffffff" stroke="#000000" stroke-width="1.8"/>
+<text x="700" y="150.75" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">Isi data penyewa</text>
+<text x="700" y="169.75" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">(nama, no HP, NIK)</text>
+<line x1="700" y1="197" x2="700" y2="227" stroke="#000" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="485.0" y="228.0" width="430" height="84" rx="30" ry="30" fill="#ffffff" stroke="#000000" stroke-width="1.8"/>
+<text x="700" y="265.75" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">Pilih jenis alat &amp; alat,</text>
+<text x="700" y="284.75" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">tambahkan ke daftar sewa</text>
+<line x1="700" y1="312" x2="700" y2="342" stroke="#000" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="485.0" y="342.0" width="430" height="86" rx="30" ry="30" fill="#ffffff" stroke="#000000" stroke-width="1.8"/>
+<text x="700" y="380.75" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">Isi lama sewa, hari telat,</text>
+<text x="700" y="399.75" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">centang Member (diskon 10%)</text>
+<line x1="700" y1="428" x2="700" y2="457" stroke="#000" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="470.0" y="458.0" width="460" height="104" rx="30" ry="30" fill="#ffffff" stroke="#000000" stroke-width="1.8"/>
+<text x="700" y="505.75" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">Pilih jenis &amp; isi nomor kartu jaminan</text>
+<text x="700" y="524.75" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">(KTP / SIM / KTM / Kartu Pelajar)</text>
+<line x1="700" y1="562" x2="700" y2="586" stroke="#000" stroke-width="1.8" marker-end="url(#arrow)"/>
+<rect x="485.0" y="586.0" width="430" height="78" rx="30" ry="30" fill="#ffffff" stroke="#000000" stroke-width="1.8"/>
+<text x="700" y="630.25" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">Klik Hitung &amp; Cetak Struk</text>
+<line x1="700" y1="664" x2="700" y2="712" stroke="#000" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polygon points="700,712 850,770 700,828 550,770" fill="#ffffff" stroke="#000000" stroke-width="1.8"/><text x="700" y="775" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">Input valid?</text>
+<line x1="850" y1="770" x2="1040" y2="770" stroke="#000" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="905" y="760" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#000">Tidak</text>
+<rect x="1040.0" y="714.0" width="410" height="112" rx="30" ry="30" fill="#ffffff" stroke="#000000" stroke-width="1.8"/>
+<text x="1245" y="756.25" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">Tampilkan messagebox error</text>
+<text x="1245" y="775.25" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">(kosong / tidak valid /</text>
+<text x="1245" y="794.25" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">nomor kartu salah)</text>
+<polyline points="1245,714 1245,152 915,152" fill="none" stroke="#000" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="1257" y="470" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#000">ulangi</text>
+<line x1="700" y1="828" x2="700" y2="878" stroke="#000" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="715" y="856" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#000">Ya</text>
+<rect x="470.0" y="878.0" width="460" height="114" rx="30" ry="30" fill="#ffffff" stroke="#000000" stroke-width="1.8"/>
+<text x="700" y="930.75" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">Buat objek Penyewa, Jaminan &amp; Penyewaan</text>
+<text x="700" y="949.75" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">hitung_sewa() (polimorfisme)</text>
+<line x1="700" y1="992" x2="700" y2="1065" stroke="#000" stroke-width="1.8" marker-end="url(#arrow)"/>
+<polygon points="700,1065 850,1115 700,1165 550,1115" fill="#ffffff" stroke="#000000" stroke-width="1.8"/><text x="700" y="1120" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">Hari telat &gt; 0?</text>
+<line x1="850" y1="1115" x2="1035" y2="1115" stroke="#000" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="895" y="1105" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="middle" fill="#000">Ya</text>
+<rect x="1035.0" y="1071.0" width="380" height="88" rx="30" ry="30" fill="#ffffff" stroke="#000000" stroke-width="1.8"/>
+<text x="1225" y="1110.75" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">Hitung denda</text>
+<text x="1225" y="1129.75" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">hitung_denda(hari_telat)</text>
+<line x1="700" y1="1165" x2="700" y2="1240" stroke="#000" stroke-width="1.8" marker-end="url(#arrow)"/>
+<text x="712" y="1193" font-family="Helvetica, Arial, sans-serif" font-size="14" font-weight="normal" text-anchor="start" fill="#000">Tidak</text>
+<rect x="465.0" y="1240.0" width="470" height="100" rx="30" ry="30" fill="#ffffff" stroke="#000000" stroke-width="1.8"/>
+<text x="700" y="1285.75" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">Tampilkan struk di Text</text>
+<text x="700" y="1304.75" font-family="Helvetica, Arial, sans-serif" font-size="15" font-weight="normal" text-anchor="middle" fill="#000">(termasuk jaminan tersamar)</text>
+<polyline points="1225,1159 1225,1300 936,1300" fill="none" stroke="#000" stroke-width="1.8" marker-end="url(#arrow)"/>
+<line x1="700" y1="1340" x2="700" y2="1415" stroke="#000" stroke-width="1.8" marker-end="url(#arrow)"/>
+<circle cx="700" cy="1445" r="22" fill="#fff" stroke="#000" stroke-width="1.8"/>
+<circle cx="700" cy="1445" r="14" fill="#fff" stroke="#000" stroke-width="1.8"/>
+</svg>
